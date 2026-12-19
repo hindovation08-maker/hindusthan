@@ -1,0 +1,485 @@
+/* ==========================================================================
+   Global Reset & Base Styles
+   ========================================================================== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  min-height: 100%;
+  font-family: 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* ==========================================================================
+   Login Page Background & Layout
+   ========================================================================== */
+.login-page {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  /* Green-to-blue gradient matching the reference screenshot */
+  background: linear-gradient(
+    168deg,
+    #00a651 0%,
+    #009d75 34%,
+    #008da9 68%,
+    #0072d8 100%
+  );
+  background-attachment: fixed;
+  color: #ffffff;
+}
+
+/* ==========================================================================
+   Top-Left College Header
+   ========================================================================== */
+.college-header {
+  width: 100%;
+  padding: 18px 14px 12px;
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 10px;
+  flex-wrap: nowrap;
+  max-width: 1200px;
+}
+
+.brand-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  flex-shrink: 1;
+}
+
+/* Replaceable Logo Box */
+.logo-placeholder,
+.college-logo-img {
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  background-color: #ffffff;
+  border-radius: 2px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.14);
+}
+
+.college-logo-img {
+  object-fit: contain;
+  padding: 3px;
+}
+
+.logo-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: 3px 2px;
+  color: #166534;
+}
+
+.logo-top-text {
+  font-size: 5.5px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  line-height: 1;
+  color: #1e3a8a;
+}
+
+.logo-crest-svg {
+  width: 24px;
+  height: 24px;
+  display: block;
+}
+
+.logo-bottom-text {
+  font-size: 6.5px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  line-height: 1;
+  color: #b91c1c;
+}
+
+/* College Name Typography (White Italic Serif) */
+.college-title-block {
+  min-width: 0;
+}
+
+.college-name {
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-style: italic;
+  font-weight: 700;
+  color: #ffffff;
+  line-height: 1.08;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.12);
+}
+
+.college-name-main {
+  display: block;
+  font-size: clamp(20px, 5.2vw, 34px);
+  letter-spacing: -0.01em;
+}
+
+.college-name-sub {
+  display: block;
+  font-size: clamp(9.5px, 2.35vw, 15.5px);
+  font-weight: 600;
+  margin-top: 1px;
+}
+
+.college-status {
+  margin-top: 2px;
+  font-size: clamp(6.5px, 1.55vw, 10px);
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  color: #ff453a;
+  text-shadow: 0 1px 1px rgba(0, 0, 0, 0.25);
+  white-space: nowrap;
+}
+
+/* Accreditation Bullet List */
+.accreditation-list {
+  list-style: disc;
+  padding-left: 12px;
+  margin-left: 4px;
+  font-size: clamp(6.8px, 1.55vw, 10.5px);
+  line-height: 1.35;
+  color: rgba(255, 255, 255, 0.96);
+  flex-shrink: 1;
+  min-width: 0;
+}
+
+.accreditation-list li {
+  margin-bottom: 1px;
+}
+
+/* ==========================================================================
+   Centered White Login Card
+   ========================================================================== */
+.login-main {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px 16px 48px;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 390px;
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 34px 24px 32px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.16);
+}
+
+.demo-notice {
+  width: 100%;
+  max-width: 560px;
+  padding: 10px 12px;
+  border: 1px solid #92400e;
+  border-radius: 6px;
+  background-color: #fef3c7;
+  color: #78350f;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.4;
+  text-align: center;
+}
+
+.login-card .demo-notice {
+  margin-bottom: 20px;
+}
+
+.login-heading {
+  text-align: center;
+  color: #2e6d2f;
+  font-size: 21px;
+  font-weight: 400;
+  letter-spacing: 0.03em;
+  margin-bottom: 24px;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.form-group {
+  width: 100%;
+}
+
+.form-input {
+  width: 100%;
+  height: 42px;
+  padding: 0 14px;
+  border: 1px solid #dcdcdc;
+  border-radius: 4px;
+  background-color: #ffffff;
+  font-family: inherit;
+  font-size: 14px;
+  color: #333333;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-input::placeholder {
+  color: #9ca3af;
+  font-style: italic;
+  font-size: 13.5px;
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: #00a2b8;
+  box-shadow: 0 0 0 3px rgba(0, 162, 184, 0.14);
+}
+
+/* Date of Birth Field + Picker Trigger */
+.dob-field-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+.dob-text-input {
+  padding-right: 40px;
+}
+
+.dob-picker-button {
+  position: absolute;
+  right: 1px;
+  top: 1px;
+  bottom: 1px;
+  width: 38px;
+  border: none;
+  background: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #6b7280;
+  cursor: pointer;
+  border-radius: 0 4px 4px 0;
+}
+
+.dob-picker-button:hover {
+  color: #111827;
+}
+
+.chevron-icon {
+  width: 14px;
+  height: 14px;
+  pointer-events: none;
+}
+
+.dob-native-input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  cursor: pointer;
+  border: 0;
+}
+
+/* Validation Error Message */
+.form-error {
+  display: none;
+  font-size: 13px;
+  line-height: 1.4;
+  color: #b91c1c;
+  background-color: #fef2f2;
+  border: 1px solid #fecaca;
+  border-radius: 4px;
+  padding: 8px 12px;
+}
+
+.form-error.is-visible {
+  display: block;
+}
+
+.form-input.is-invalid {
+  border-color: #dc2626;
+}
+
+/* Teal-to-Blue Login Button */
+.login-button {
+  margin-top: 2px;
+  width: 100%;
+  height: 42px;
+  border: none;
+  border-radius: 4px;
+  background: linear-gradient(90deg, #00b2b5 0%, #0098c3 100%);
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 14.5px;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(0, 140, 180, 0.25);
+  transition: filter 0.18s ease, transform 0.1s ease;
+}
+
+.login-button:hover {
+  filter: brightness(0.95);
+}
+
+.login-button:active {
+  transform: translateY(1px);
+}
+
+.login-button:focus-visible {
+  outline: 2px solid #0072d8;
+  outline-offset: 2px;
+}
+
+.login-icon {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+}
+
+/* ==========================================================================
+   Result Image Page (result.html)
+   ========================================================================== */
+.result-page {
+  min-height: 100vh;
+  min-height: 100dvh;
+  margin: 0;
+  background-color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+
+.result-main {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: center;
+  justify-content: center;
+}
+
+.result-image {
+  display: block;
+  max-width: 100%;
+  max-height: calc(100vh - 96px);
+  max-height: calc(100dvh - 96px);
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+/* ==========================================================================
+   Responsive Adjustments (Small Mobile -> Tablet -> Desktop)
+   ========================================================================== */
+@media (max-width: 420px) {
+  .college-header {
+    padding: 16px 10px 10px;
+  }
+
+  .header-inner {
+    gap: 6px;
+  }
+
+  .brand-row {
+    gap: 6px;
+  }
+
+  .logo-placeholder,
+  .college-logo-img {
+    width: 42px;
+    height: 42px;
+  }
+
+  .logo-crest-svg {
+    width: 20px;
+    height: 20px;
+  }
+
+  .accreditation-list {
+    padding-left: 10px;
+    margin-left: 2px;
+  }
+
+  .login-card {
+    padding: 30px 20px 28px;
+  }
+}
+
+@media (min-width: 768px) {
+  .college-header {
+    padding: 24px 32px 16px;
+  }
+
+  .header-inner {
+    gap: 20px;
+  }
+
+  .brand-row {
+    gap: 12px;
+  }
+
+  .logo-placeholder,
+  .college-logo-img {
+    width: 62px;
+    height: 62px;
+  }
+
+  .logo-top-text {
+    font-size: 7px;
+  }
+
+  .logo-crest-svg {
+    width: 32px;
+    height: 32px;
+  }
+
+  .logo-bottom-text {
+    font-size: 8px;
+  }
+
+  .login-card {
+    max-width: 410px;
+    padding: 38px 32px 34px;
+  }
+
+  .login-heading {
+    font-size: 22px;
+    margin-bottom: 26px;
+  }
+
+  .form-input,
+  .login-button {
+    height: 44px;
+  }
+}

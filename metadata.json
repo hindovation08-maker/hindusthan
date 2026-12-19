@@ -1,0 +1,6 @@
+{
+  "name": "Hindusthan College of Engineering and Technology - Student Portal",
+  "description": "Responsive student login prototype and result display page prepared for Firebase Hosting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

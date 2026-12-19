@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Login | Hindusthan College of Engineering and Technology</title>
+    <meta
+      name="description"
+      content="Student login portal prototype for Hindusthan College of Engineering and Technology."
+    />
+    <meta
+      property="og:title"
+      content="Student Login | Hindusthan College of Engineering and Technology"
+    />
+    <meta
+      property="og:description"
+      content="Student login portal prototype for Hindusthan College of Engineering and Technology."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="login-page">
+    <header class="college-header">
+      <div class="header-inner">
+        <div class="brand-row">
+          <img
+            src="assets/hicetlog.png"
+            alt="Hindusthan College of Engineering and Technology logo"
+            class="college-logo-img"
+          />
+
+          <div class="college-title-block">
+            <h1 class="college-name">
+              <span class="college-name-main">Hindusthan</span>
+              <span class="college-name-sub">College of Engineering and Technology</span>
+            </h1>
+            <p class="college-status">(AN AUTONOMOUS INSTITUTION)</p>
+          </div>
+        </div>
+
+        <ul class="accreditation-list" aria-label="College Accreditations">
+          <li>Approved by AICTE, New Delhi.</li>
+          <li>Permanently Affiliated to Anna University, Chennai.</li>
+          <li>Accredited by NAAC with 'A+' Grade.</li>
+          <li>Accredited by NBA (Aero, CSE, ECE, IT &amp; Mech).</li>
+        </ul>
+      </div>
+    </header>
+
+    <main class="login-main">
+      <section class="login-card" aria-labelledby="login-heading">
+        <p class="demo-notice" role="note">
+          Demo only — this prototype does not authenticate users. Do not enter real personal information.
+        </p>
+        <h2 id="login-heading" class="login-heading">STUDENT LOGIN</h2>
+
+        <form id="studentLoginForm" class="login-form" novalidate>
+          <div class="form-group">
+            <label for="registerNumber" class="sr-only">Register Number</label>
+            <input
+              type="text"
+              id="registerNumber"
+              name="registerNumber"
+              class="form-input"
+              placeholder="Register Number"
+              autocomplete="off"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="dobInput" class="sr-only">Date of Birth (DD/MM/YYYY)</label>
+            <div class="dob-field-wrapper">
+              <input
+                type="text"
+                id="dobInput"
+                name="dob"
+                class="form-input dob-text-input"
+                placeholder="Date of Birth (DD/MM/YYYY)"
+                maxlength="10"
+                inputmode="numeric"
+                autocomplete="off"
+                required
+              />
+              <button
+                type="button"
+                id="dobPickerButton"
+                class="dob-picker-button"
+                aria-label="Open date picker"
+                title="Select Date of Birth"
+              >
+                <svg
+                  class="chevron-icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+                <input
+                  type="date"
+                  id="dobNativePicker"
+                  class="dob-native-input"
+                  min="1950-01-01"
+                  aria-label="Choose Date of Birth"
+                  tabindex="-1"
+                />
+              </button>
+            </div>
+          </div>
+
+          <p id="formError" class="form-error" role="alert" aria-live="polite"></p>
+
+          <button type="submit" class="login-button">
+            <svg
+              class="login-icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4" />
+              <polyline points="10 17 15 12 10 7" />
+              <line x1="15" y1="12" x2="3" y2="12" />
+            </svg>
+            <span>Login</span>
+          </button>
+        </form>
+      </section>
+    </main>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
